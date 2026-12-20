@@ -1,0 +1,21 @@
+# Julia build artefacts and local state
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+docs/build/
+
+# Runtime data: the SQLite database lives here and must not be committed
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Local environment
+.env
+.env.local
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
