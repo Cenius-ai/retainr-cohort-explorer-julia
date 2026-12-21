@@ -78,7 +78,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Folder layout: `bin/`, `data/`, `db/`, `public/`, `src/`, `test/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Built in Julia (59 files). For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+Folder layout: `bin/`, `data/`, `db/`, `public/`, `src/`, `test/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Built in Julia (47 files). For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
